@@ -31,7 +31,7 @@ Ending Cell 6------------------------------------------
 Executing Cell 7---------------------------------------
 Loading model from /qfs/people/chen200/Computation/Python/work/Mine/SFA/imagegrains/models/IG2_full_set_cp_SAM
 
-Loading model in 2.30 seconds
+Loading model in 2.38 seconds
 
 === Model Information ===
 Model ID: IG2_full_set_cp_SAM
@@ -52,14 +52,14 @@ Processing folder: 20250916_DetertM2012_FieldValidateBaseGrain
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:08,  8.82s/image]
-1image [00:08,  8.82s/image]
+1image [00:09,  9.60s/image]
+1image [00:09,  9.60s/image]
 
-/tmp/ipykernel_5118/3218484821.py:120: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+/tmp/ipykernel_9113/3218484821.py:120: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
   sts_all = pd.concat([sts_all, sts_df], ignore_index=True)
 
-BASEGRAIN2p2georef1775x1989.jpg, 1/1, image read time 0.05 seconds, inference time 13.51 seconds....
-20250916_DetertM2012_FieldValidateBaseGrain total image read time: 0.05 seconds, total predict time: 13.51 seconds
+BASEGRAIN2p2georef1775x1989.jpg, 1/1, image read time 0.05 seconds, inference time 14.30 seconds....
+20250916_DetertM2012_FieldValidateBaseGrain total image read time: 0.05 seconds, total predict time: 14.30 seconds
 
 ==================================================================================================================================
 Processing folder: 20250916_MairD2024_FieldValidateMair2024K1
@@ -67,12 +67,12 @@ Processing folder: 20250916_MairD2024_FieldValidateMair2024K1
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:05,  5.79s/image]
-1image [00:05,  5.79s/image]
+1image [00:06,  6.44s/image]
+1image [00:06,  6.45s/image]
 
 
-K1.jpg, 1/1, image read time 0.04 seconds, inference time 8.18 seconds....
-20250916_MairD2024_FieldValidateMair2024K1 total image read time: 0.04 seconds, total predict time: 8.18 seconds
+K1.jpg, 1/1, image read time 0.04 seconds, inference time 8.83 seconds....
+20250916_MairD2024_FieldValidateMair2024K1 total image read time: 0.04 seconds, total predict time: 8.83 seconds
 
 ==================================================================================================================================
 Processing folder: 20260430_MairD2026IG2_APF2
@@ -80,65 +80,65 @@ Processing folder: 20260430_MairD2026IG2_APF2
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:00,  2.34image/s]
-1image [00:00,  2.34image/s]
+1image [00:00,  2.30image/s]
+1image [00:00,  2.29image/s]
 
 
-DS8-S2_3.jpg, 1/10, image read time 0.01 seconds, inference time 1.07 seconds....
-
-Combining predictions for 1 images:
-
-0image [00:00, ?image/s]
-1image [00:00,  3.36image/s]
-1image [00:00,  3.34image/s]
-
-
-GU_bar7_0.jpg, 2/10, image read time 0.01 seconds, inference time 0.78 seconds....
+DS8-S2_3.jpg, 1/10, image read time 0.01 seconds, inference time 1.08 seconds....
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:00,  2.32image/s]
+1image [00:00,  3.51image/s]
+1image [00:00,  3.50image/s]
+
+
+GU_bar7_0.jpg, 2/10, image read time 0.01 seconds, inference time 0.77 seconds....
+
+Combining predictions for 1 images:
+
+0image [00:00, ?image/s]
+1image [00:00,  2.21image/s]
+1image [00:00,  2.20image/s]
+
+
+K1_2_C1_DJI_0385_clipped_4.jpg, 3/10, image read time 0.01 seconds, inference time 1.01 seconds....
+
+Combining predictions for 1 images:
+
+0image [00:00, ?image/s]
+1image [00:00,  2.31image/s]
 1image [00:00,  2.31image/s]
 
 
-K1_2_C1_DJI_0385_clipped_4.jpg, 3/10, image read time 0.01 seconds, inference time 0.99 seconds....
+L2_1_C1_DJI_0371_3.jpg, 4/10, image read time 0.01 seconds, inference time 0.96 seconds....
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:00,  2.36image/s]
-1image [00:00,  2.35image/s]
+1image [00:00,  3.29image/s]
+1image [00:00,  3.27image/s]
 
 
-L2_1_C1_DJI_0371_3.jpg, 4/10, image read time 0.01 seconds, inference time 0.95 seconds....
-
-Combining predictions for 1 images:
-
-0image [00:00, ?image/s]
-1image [00:00,  3.46image/s]
-1image [00:00,  3.45image/s]
-
-
-S9_5_C1_DJI_0102_2.jpg, 5/10, image read time 0.01 seconds, inference time 0.80 seconds....
+S9_5_C1_DJI_0102_2.jpg, 5/10, image read time 0.01 seconds, inference time 0.82 seconds....
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:00,  2.56image/s]
-1image [00:00,  2.55image/s]
+1image [00:00,  2.51image/s]
+1image [00:00,  2.51image/s]
 
 
-S9_6_C1_DJI_0677_2.jpg, 6/10, image read time 0.01 seconds, inference time 0.94 seconds....
+S9_6_C1_DJI_0677_2.jpg, 6/10, image read time 0.01 seconds, inference time 0.95 seconds....
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:00,  3.23image/s]
-1image [00:00,  3.22image/s]
+1image [00:00,  3.39image/s]
+1image [00:00,  3.37image/s]
 
 
-Simme_1633_2.jpg, 7/10, image read time 0.01 seconds, inference time 0.99 seconds....
+Simme_1633_2.jpg, 7/10, image read time 0.01 seconds, inference time 0.98 seconds....
 
 Combining predictions for 1 images:
 
@@ -152,21 +152,21 @@ deer_creek_004_0.jpg, 8/10, image read time 0.01 seconds, inference time 0.90 se
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:00,  2.96image/s]
-1image [00:00,  2.92image/s]
+1image [00:00,  3.00image/s]
+1image [00:00,  2.99image/s]
 
 
-hiddencreek_003_3.jpg, 9/10, image read time 0.01 seconds, inference time 0.93 seconds....
+hiddencreek_003_3.jpg, 9/10, image read time 0.01 seconds, inference time 0.92 seconds....
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:00,  2.43image/s]
-1image [00:00,  2.43image/s]
+1image [00:00,  2.30image/s]
+1image [00:00,  2.29image/s]
 
 
-kanakacreek_020_4.jpg, 10/10, image read time 0.01 seconds, inference time 1.04 seconds....
-20260430_MairD2026IG2_APF2 total image read time: 0.10 seconds, total predict time: 9.40 seconds
+kanakacreek_020_4.jpg, 10/10, image read time 0.01 seconds, inference time 1.06 seconds....
+20260430_MairD2026IG2_APF2 total image read time: 0.12 seconds, total predict time: 9.46 seconds
 
 ==================================================================================================================================
 Processing folder: 20260430_MairD2026IG2_AR
@@ -174,8 +174,8 @@ Processing folder: 20260430_MairD2026IG2_AR
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:00,  3.29image/s]
-1image [00:00,  3.28image/s]
+1image [00:00,  3.35image/s]
+1image [00:00,  3.33image/s]
 
 
 DJI_0039_1_1.jpg, 1/3, image read time 0.01 seconds, inference time 0.87 seconds....
@@ -183,21 +183,21 @@ DJI_0039_1_1.jpg, 1/3, image read time 0.01 seconds, inference time 0.87 seconds
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:00,  3.24image/s]
-1image [00:00,  3.23image/s]
+1image [00:00,  3.10image/s]
+1image [00:00,  3.09image/s]
 
 
-DJI_0536_1_4.jpg, 2/3, image read time 0.01 seconds, inference time 0.79 seconds....
+DJI_0536_1_4.jpg, 2/3, image read time 0.01 seconds, inference time 0.81 seconds....
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:00,  2.52image/s]
-1image [00:00,  2.51image/s]
+1image [00:00,  2.58image/s]
+1image [00:00,  2.57image/s]
 
 
-DSC_0577_1.jpg, 3/3, image read time 0.01 seconds, inference time 0.97 seconds....
-20260430_MairD2026IG2_AR total image read time: 0.03 seconds, total predict time: 2.63 seconds
+DSC_0577_1.jpg, 3/3, image read time 0.01 seconds, inference time 0.96 seconds....
+20260430_MairD2026IG2_AR total image read time: 0.04 seconds, total predict time: 2.64 seconds
 
 ==================================================================================================================================
 Processing folder: 20260430_MairD2026IG2_FH2
@@ -205,8 +205,8 @@ Processing folder: 20260430_MairD2026IG2_FH2
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:00,  2.79image/s]
-1image [00:00,  2.78image/s]
+1image [00:00,  2.73image/s]
+1image [00:00,  2.72image/s]
 
 
 4_P1060348_3.jpg, 1/1, image read time 0.01 seconds, inference time 0.86 seconds....
@@ -218,12 +218,12 @@ Processing folder: 20260430_MairD2026IG2_HP
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:09,  9.91s/image]
-1image [00:09,  9.92s/image]
+1image [00:10, 10.01s/image]
+1image [00:10, 10.01s/image]
 
 
-CREF_2_T1.jpg, 1/1, image read time 0.12 seconds, inference time 20.03 seconds....
-20260430_MairD2026IG2_HP total image read time: 0.12 seconds, total predict time: 20.03 seconds
+CREF_2_T1.jpg, 1/1, image read time 0.12 seconds, inference time 20.12 seconds....
+20260430_MairD2026IG2_HP total image read time: 0.12 seconds, total predict time: 20.12 seconds
 
 ==================================================================================================================================
 Processing folder: 20260430_MairD2026IG2_JF
@@ -231,10 +231,10 @@ Processing folder: 20260430_MairD2026IG2_JF
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:00,  8.16image/s]
-1image [00:00,  8.07image/s]
-T1_Q2_0__2.jpg, 1/1, image read time 0.01 seconds, inference time 0.48 seconds....
-20260430_MairD2026IG2_JF total image read time: 0.01 seconds, total predict time: 0.48 seconds
+1image [00:00,  7.96image/s]
+1image [00:00,  7.88image/s]
+T1_Q2_0__2.jpg, 1/1, image read time 0.01 seconds, inference time 0.49 seconds....
+20260430_MairD2026IG2_JF total image read time: 0.01 seconds, total predict time: 0.49 seconds
 
 ==================================================================================================================================
 Processing folder: 20260430_MairD2026IG2_NB2
@@ -244,36 +244,37 @@ Processing folder: 20260430_MairD2026IG2_NB2
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:00,  9.36image/s]
-1image [00:00,  9.25image/s]
 Could not combine preds for P5220768_2_cut due to an empty prediction! Using grains from one inferrence only.
-P5220768_2_cut.jpg, 1/7, image read time 0.01 seconds, inference time 0.39 seconds....
+
+1image [00:00,  3.86image/s]
+1image [00:00,  3.84image/s]
+P5220768_2_cut.jpg, 1/7, image read time 0.01 seconds, inference time 0.55 seconds....
 
 
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:00,  5.48image/s]
-1image [00:00,  5.44image/s]
-P5220899_1.jpg, 2/7, image read time 0.01 seconds, inference time 0.58 seconds....
+1image [00:00,  5.28image/s]
+1image [00:00,  5.24image/s]
+P5220899_1.jpg, 2/7, image read time 0.01 seconds, inference time 0.59 seconds....
 
 
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:00,  1.31image/s]
-1image [00:00,  1.31image/s]
+1image [00:00,  1.16image/s]
+1image [00:00,  1.15image/s]
 
 
-P5240929_Crop_3.jpg, 3/7, image read time 0.03 seconds, inference time 2.02 seconds....
+P5240929_Crop_3.jpg, 3/7, image read time 0.03 seconds, inference time 2.12 seconds....
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:00,  5.60image/s]
-1image [00:00,  5.56image/s]
+1image [00:00,  5.71image/s]
+1image [00:00,  5.67image/s]
 P5240982_1.jpg, 4/7, image read time 0.01 seconds, inference time 0.61 seconds....
 
 
@@ -281,17 +282,17 @@ P5240982_1.jpg, 4/7, image read time 0.01 seconds, inference time 0.61 seconds..
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:00,  2.48image/s]
-1image [00:00,  2.47image/s]
+1image [00:00,  2.40image/s]
+1image [00:00,  2.39image/s]
 
 
-P5251741_Crop2.jpg, 5/7, image read time 0.01 seconds, inference time 1.02 seconds....
+P5251741_Crop2.jpg, 5/7, image read time 0.01 seconds, inference time 1.03 seconds....
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:00,  4.81image/s]
-1image [00:00,  4.78image/s]
+1image [00:00,  4.68image/s]
+1image [00:00,  4.65image/s]
 
 
 P5252021_1.jpg, 6/7, image read time 0.01 seconds, inference time 0.61 seconds....
@@ -299,12 +300,12 @@ P5252021_1.jpg, 6/7, image read time 0.01 seconds, inference time 0.61 seconds..
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:01,  1.17s/image]
-1image [00:01,  1.17s/image]
+1image [00:01,  1.15s/image]
+1image [00:01,  1.15s/image]
 
 
-P5262238_1.jpg, 7/7, image read time 0.02 seconds, inference time 2.98 seconds....
-20260430_MairD2026IG2_NB2 total image read time: 0.10 seconds, total predict time: 8.21 seconds
+P5262238_1.jpg, 7/7, image read time 0.02 seconds, inference time 2.96 seconds....
+20260430_MairD2026IG2_NB2 total image read time: 0.11 seconds, total predict time: 8.48 seconds
 
 ==================================================================================================================================
 Processing folder: 20260430_MairD2026IG2_NZ1
@@ -312,21 +313,21 @@ Processing folder: 20260430_MairD2026IG2_NZ1
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:00,  3.10image/s]
-1image [00:00,  3.09image/s]
+1image [00:00,  3.02image/s]
+1image [00:00,  3.01image/s]
 
 
-Outcrop_KRS_22_37_0_48_IMG_6617_cropped_5.jpg, 1/2, image read time 0.01 seconds, inference time 0.86 seconds....
+Outcrop_KRS_22_37_0_48_IMG_6617_cropped_5.jpg, 1/2, image read time 0.01 seconds, inference time 0.88 seconds....
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:01,  1.67s/image]
-1image [00:01,  1.67s/image]
+1image [00:01,  1.70s/image]
+1image [00:01,  1.70s/image]
 
 
-Outcrop_KRS_22_47_18_40_IMG_6628_cropped_1.jpg, 2/2, image read time 0.02 seconds, inference time 2.88 seconds....
-20260430_MairD2026IG2_NZ1 total image read time: 0.03 seconds, total predict time: 3.74 seconds
+Outcrop_KRS_22_47_18_40_IMG_6628_cropped_1.jpg, 2/2, image read time 0.02 seconds, inference time 2.92 seconds....
+20260430_MairD2026IG2_NZ1 total image read time: 0.03 seconds, total predict time: 3.80 seconds
 
 ==================================================================================================================================
 Processing folder: 20260430_MairD2026IG2_NZ2
@@ -338,7 +339,7 @@ Combining predictions for 1 images:
 1image [00:01,  1.05s/image]
 
 
-Stream_sediment_HUR_22_1_20221209_092754_cropped_0_1.jpg, 1/4, image read time 0.02 seconds, inference time 2.89 seconds....
+Stream_sediment_HUR_22_1_20221209_092754_cropped_0_1.jpg, 1/4, image read time 0.02 seconds, inference time 2.88 seconds....
 
 Combining predictions for 1 images:
 
@@ -347,26 +348,26 @@ Combining predictions for 1 images:
 1image [00:01,  1.34s/image]
 
 
-Stream_sediment_HUR_22_1_20221209_092758_cropped_3__add1.jpg, 2/4, image read time 0.02 seconds, inference time 3.34 seconds....
+Stream_sediment_HUR_22_1_20221209_092758_cropped_3__add1.jpg, 2/4, image read time 0.02 seconds, inference time 3.35 seconds....
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:02,  2.41s/image]
-1image [00:02,  2.42s/image]
+1image [00:02,  2.43s/image]
+1image [00:02,  2.43s/image]
 
 
-Stream_sediment_HUR_22_1_20221209_092807_cropped_0_4.jpg, 3/4, image read time 0.03 seconds, inference time 6.96 seconds....
+Stream_sediment_HUR_22_1_20221209_092807_cropped_0_4.jpg, 3/4, image read time 0.03 seconds, inference time 6.94 seconds....
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
 1image [00:01,  1.42s/image]
-1image [00:01,  1.42s/image]
+1image [00:01,  1.43s/image]
 
 
 Stream_sediment_KRS_21_48_4_P1030803_cropped__add1.jpg, 4/4, image read time 0.02 seconds, inference time 3.31 seconds....
-20260430_MairD2026IG2_NZ2 total image read time: 0.09 seconds, total predict time: 16.49 seconds
+20260430_MairD2026IG2_NZ2 total image read time: 0.10 seconds, total predict time: 16.47 seconds
 
 ==================================================================================================================================
 Processing folder: 20260430_MairD2026IG2_PR
@@ -374,21 +375,21 @@ Processing folder: 20260430_MairD2026IG2_PR
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:01,  1.68s/image]
-1image [00:01,  1.69s/image]
+1image [00:01,  1.66s/image]
+1image [00:01,  1.66s/image]
 
 
-IMG_0167_0.jpg, 1/2, image read time 0.02 seconds, inference time 3.46 seconds....
+IMG_0167_0.jpg, 1/2, image read time 0.02 seconds, inference time 3.43 seconds....
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:01,  1.54s/image]
-1image [00:01,  1.55s/image]
+1image [00:01,  1.59s/image]
+1image [00:01,  1.59s/image]
 
 
-IMG_0239_0.jpg, 2/2, image read time 0.02 seconds, inference time 3.50 seconds....
-20260430_MairD2026IG2_PR total image read time: 0.04 seconds, total predict time: 6.96 seconds
+IMG_0239_0.jpg, 2/2, image read time 0.08 seconds, inference time 3.56 seconds....
+20260430_MairD2026IG2_PR total image read time: 0.10 seconds, total predict time: 6.99 seconds
 
 ==================================================================================================================================
 Processing folder: 20260430_MairD2026IG2_S12
@@ -396,8 +397,8 @@ Processing folder: 20260430_MairD2026IG2_S12
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
+1image [00:00,  2.13image/s]
 1image [00:00,  2.12image/s]
-1image [00:00,  2.11image/s]
 
 
 S1_a_DJI_0003_2_0.jpg, 1/4, image read time 0.01 seconds, inference time 1.06 seconds....
@@ -405,30 +406,30 @@ S1_a_DJI_0003_2_0.jpg, 1/4, image read time 0.01 seconds, inference time 1.06 se
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:00,  2.21image/s]
-1image [00:00,  2.20image/s]
+1image [00:00,  2.31image/s]
+1image [00:00,  2.31image/s]
 
 
-S1_g_DJI_0171_2_0.jpg, 2/4, image read time 0.01 seconds, inference time 1.05 seconds....
-
-Combining predictions for 1 images:
-
-0image [00:00, ?image/s]
-1image [00:00,  2.13image/s]
-1image [00:00,  2.13image/s]
-
-
-S1_g_DJI_0171_2_3.jpg, 3/4, image read time 0.01 seconds, inference time 1.12 seconds....
+S1_g_DJI_0171_2_0.jpg, 2/4, image read time 0.01 seconds, inference time 1.03 seconds....
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
+1image [00:00,  2.19image/s]
+1image [00:00,  2.19image/s]
+
+
+S1_g_DJI_0171_2_3.jpg, 3/4, image read time 0.01 seconds, inference time 1.11 seconds....
+
+Combining predictions for 1 images:
+
+0image [00:00, ?image/s]
+1image [00:00,  1.95image/s]
 1image [00:00,  1.94image/s]
-1image [00:00,  1.93image/s]
 
 
 S1_g_DJI_0208_2_6.jpg, 4/4, image read time 0.01 seconds, inference time 1.07 seconds....
-20260430_MairD2026IG2_S12 total image read time: 0.04 seconds, total predict time: 4.31 seconds
+20260430_MairD2026IG2_S12 total image read time: 0.04 seconds, total predict time: 4.27 seconds
 
 ==================================================================================================================================
 Processing folder: 20260430_YC_YRBCRBWAUSA
@@ -436,174 +437,174 @@ Processing folder: 20260430_YC_YRBCRBWAUSA
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:24, 24.46s/image]
-1image [00:24, 24.47s/image]
+1image [00:23, 23.37s/image]
+1image [00:23, 23.38s/image]
 
 
-DJI_0113_240.png, 1/19, image read time 1.12 seconds, inference time 39.76 seconds....
-
-Combining predictions for 1 images:
-
-0image [00:00, ?image/s]
-1image [00:22, 22.65s/image]
-1image [00:22, 22.66s/image]
-
-
-DJI_0113_720.png, 2/19, image read time 1.10 seconds, inference time 40.88 seconds....
+DJI_0113_240.png, 1/19, image read time 1.01 seconds, inference time 38.65 seconds....
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:09,  9.24s/image]
-1image [00:09,  9.25s/image]
+1image [00:22, 22.68s/image]
+1image [00:22, 22.69s/image]
 
 
-DJI_0113_1080.png, 3/19, image read time 1.00 seconds, inference time 24.54 seconds....
-
-Combining predictions for 1 images:
-
-0image [00:00, ?image/s]
-1image [00:20, 20.18s/image]
-1image [00:20, 20.18s/image]
-
-
-DJI_0113_1200.png, 4/19, image read time 1.11 seconds, inference time 42.43 seconds....
+DJI_0113_720.png, 2/19, image read time 0.99 seconds, inference time 40.88 seconds....
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:17, 18.00s/image]
-1image [00:17, 18.00s/image]
+1image [00:09,  9.04s/image]
+1image [00:09,  9.04s/image]
 
 
-DJI_0113_2160.png, 5/19, image read time 1.00 seconds, inference time 38.64 seconds....
-
-Combining predictions for 1 images:
-
-0image [00:00, ?image/s]
-1image [00:54, 54.92s/image]
-1image [00:54, 54.93s/image]
-
-
-DJI_0113_3240.png, 6/19, image read time 1.29 seconds, inference time 70.85 seconds....
+DJI_0113_1080.png, 3/19, image read time 1.12 seconds, inference time 24.33 seconds....
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:26, 26.66s/image]
-1image [00:26, 26.67s/image]
+1image [00:19, 19.71s/image]
+1image [00:19, 19.71s/image]
 
 
-DJI_0113_4200.png, 7/19, image read time 1.57 seconds, inference time 44.24 seconds....
-
-Combining predictions for 1 images:
-
-0image [00:00, ?image/s]
-1image [00:09,  9.60s/image]
-1image [00:09,  9.61s/image]
-
-
-DJI_0113_4440.png, 8/19, image read time 0.98 seconds, inference time 25.84 seconds....
+DJI_0113_1200.png, 4/19, image read time 0.99 seconds, inference time 41.93 seconds....
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:13, 13.35s/image]
-1image [00:13, 13.35s/image]
+1image [00:18, 18.10s/image]
+1image [00:18, 18.11s/image]
 
 
-DJI_0113_4680.png, 9/19, image read time 1.63 seconds, inference time 30.65 seconds....
-
-Combining predictions for 1 images:
-
-0image [00:00, ?image/s]
-1image [00:13, 13.22s/image]
-1image [00:13, 13.23s/image]
-
-
-IMG_0830.JPG, 10/19, image read time 1.16 seconds, inference time 37.58 seconds....
+DJI_0113_2160.png, 5/19, image read time 0.99 seconds, inference time 38.67 seconds....
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:03,  3.39s/image]
-1image [00:03,  3.39s/image]
+1image [00:54, 54.77s/image]
+1image [00:54, 54.78s/image]
 
 
-IMG_1389.JPG, 11/19, image read time 0.05 seconds, inference time 6.12 seconds....
-
-Combining predictions for 1 images:
-
-0image [00:00, ?image/s]
-1image [00:07,  7.66s/image]
-1image [00:07,  7.66s/image]
-
-
-IMG_3016_1.JPG, 12/19, image read time 0.16 seconds, inference time 22.65 seconds....
+DJI_0113_3240.png, 6/19, image read time 1.04 seconds, inference time 70.68 seconds....
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:07,  7.98s/image]
-1image [00:07,  7.98s/image]
+1image [00:29, 29.07s/image]
+1image [00:29, 29.08s/image]
 
 
-IMG_3021_1.JPG, 13/19, image read time 0.15 seconds, inference time 20.20 seconds....
-
-Combining predictions for 1 images:
-
-0image [00:00, ?image/s]
-1image [00:10, 10.02s/image]
-1image [00:10, 10.03s/image]
-
-
-SSS_C21_20220727_16.jpg, 14/19, image read time 0.20 seconds, inference time 23.79 seconds....
+DJI_0113_4200.png, 7/19, image read time 1.04 seconds, inference time 46.60 seconds....
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:09,  9.24s/image]
-1image [00:09,  9.24s/image]
+1image [00:09,  9.59s/image]
+1image [00:09,  9.59s/image]
 
 
-SSS_S01_20220727_53.jpg, 15/19, image read time 0.16 seconds, inference time 18.76 seconds....
-
-Combining predictions for 1 images:
-
-0image [00:00, ?image/s]
-1image [01:36, 96.55s/image]
-1image [01:36, 96.56s/image]
-
-
-SSS_S02_20220727_9.jpg, 16/19, image read time 0.27 seconds, inference time 112.03 seconds....
+DJI_0113_4440.png, 8/19, image read time 0.99 seconds, inference time 25.79 seconds....
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:03,  3.49s/image]
-1image [00:03,  3.49s/image]
+1image [00:13, 13.29s/image]
+1image [00:13, 13.30s/image]
 
 
-SSS_S48R_20220727_1.jpg, 17/19, image read time 0.06 seconds, inference time 7.65 seconds....
-
-Combining predictions for 1 images:
-
-0image [00:00, ?image/s]
-1image [00:07,  7.95s/image]
-1image [00:07,  7.95s/image]
-
-
-SSS_S51_20220726_1.jpg, 18/19, image read time 0.22 seconds, inference time 15.18 seconds....
+DJI_0113_4680.png, 9/19, image read time 1.15 seconds, inference time 30.33 seconds....
 
 Combining predictions for 1 images:
 
 0image [00:00, ?image/s]
-1image [00:05,  5.01s/image]
-1image [00:05,  5.01s/image]
-SSS_S55N_20220726_13.jpg, 19/19, image read time 0.22 seconds, inference time 14.23 seconds....
-20260430_YC_YRBCRBWAUSA total image read time: 13.44 seconds, total predict time: 636.02 seconds
+1image [00:13, 13.24s/image]
+1image [00:13, 13.24s/image]
 
-Total inference time for 13 folders: 745.46 seconds
+
+IMG_0830.JPG, 10/19, image read time 0.53 seconds, inference time 37.52 seconds....
+
+Combining predictions for 1 images:
+
+0image [00:00, ?image/s]
+1image [00:03,  3.50s/image]
+1image [00:03,  3.51s/image]
+
+
+IMG_1389.JPG, 11/19, image read time 0.10 seconds, inference time 6.16 seconds....
+
+Combining predictions for 1 images:
+
+0image [00:00, ?image/s]
+1image [00:07,  7.90s/image]
+1image [00:07,  7.90s/image]
+
+
+IMG_3016_1.JPG, 12/19, image read time 0.16 seconds, inference time 22.85 seconds....
+
+Combining predictions for 1 images:
+
+0image [00:00, ?image/s]
+1image [00:08,  8.27s/image]
+1image [00:08,  8.28s/image]
+
+
+IMG_3021_1.JPG, 13/19, image read time 0.15 seconds, inference time 20.48 seconds....
+
+Combining predictions for 1 images:
+
+0image [00:00, ?image/s]
+1image [00:09,  9.62s/image]
+1image [00:09,  9.62s/image]
+
+
+SSS_C21_20220727_16.jpg, 14/19, image read time 0.17 seconds, inference time 23.41 seconds....
+
+Combining predictions for 1 images:
+
+0image [00:00, ?image/s]
+1image [00:08,  8.35s/image]
+1image [00:08,  8.35s/image]
+
+
+SSS_S01_20220727_53.jpg, 15/19, image read time 0.17 seconds, inference time 17.89 seconds....
+
+Combining predictions for 1 images:
+
+0image [00:00, ?image/s]
+1image [01:23, 83.76s/image]
+1image [01:23, 83.77s/image]
+
+
+SSS_S02_20220727_9.jpg, 16/19, image read time 0.26 seconds, inference time 99.26 seconds....
+
+Combining predictions for 1 images:
+
+0image [00:00, ?image/s]
+1image [00:03,  3.58s/image]
+1image [00:03,  3.58s/image]
+
+
+SSS_S48R_20220727_1.jpg, 17/19, image read time 0.06 seconds, inference time 7.70 seconds....
+
+Combining predictions for 1 images:
+
+0image [00:00, ?image/s]
+1image [00:07,  7.89s/image]
+1image [00:07,  7.89s/image]
+
+
+SSS_S51_20220726_1.jpg, 18/19, image read time 0.15 seconds, inference time 14.96 seconds....
+
+Combining predictions for 1 images:
+
+0image [00:00, ?image/s]
+1image [00:04,  4.82s/image]
+1image [00:04,  4.82s/image]
+SSS_S55N_20220726_13.jpg, 19/19, image read time 0.23 seconds, inference time 14.03 seconds....
+20260430_YC_YRBCRBWAUSA total image read time: 11.30 seconds, total predict time: 622.12 seconds
+
+Total inference time for 13 folders: 731.35 seconds
 
 
 
@@ -622,17 +623,18 @@ K1_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 ==================================================================================================================================
 20260430_MairD2026IG2_APF2: DS8-S2_3.jpg (1/10)
 DS8-S2_3_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
+
 DS8-S2_3_gsd.csv found, skipping grain sizing...
 20260430_MairD2026IG2_APF2: GU_bar7_0.jpg (2/10)
 GU_bar7_0_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 GU_bar7_0_gsd.csv found, skipping grain sizing...
 20260430_MairD2026IG2_APF2: K1_2_C1_DJI_0385_clipped_4.jpg (3/10)
 K1_2_C1_DJI_0385_clipped_4_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
-
 K1_2_C1_DJI_0385_clipped_4_gsd.csv found, skipping grain sizing...
 20260430_MairD2026IG2_APF2: L2_1_C1_DJI_0371_3.jpg (4/10)
 L2_1_C1_DJI_0371_3_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 L2_1_C1_DJI_0371_3_gsd.csv found, skipping grain sizing...
+
 20260430_MairD2026IG2_APF2: S9_5_C1_DJI_0102_2.jpg (5/10)
 S9_5_C1_DJI_0102_2_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 S9_5_C1_DJI_0102_2_gsd.csv found, skipping grain sizing...
@@ -645,9 +647,9 @@ Simme_1633_2_gsd.csv found, skipping grain sizing...
 20260430_MairD2026IG2_APF2: deer_creek_004_0.jpg (8/10)
 deer_creek_004_0_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 deer_creek_004_0_gsd.csv found, skipping grain sizing...
+
 20260430_MairD2026IG2_APF2: hiddencreek_003_3.jpg (9/10)
 hiddencreek_003_3_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
-
 hiddencreek_003_3_gsd.csv found, skipping grain sizing...
 20260430_MairD2026IG2_APF2: kanakacreek_020_4.jpg (10/10)
 kanakacreek_020_4_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
@@ -659,6 +661,7 @@ DJI_0039_1_1_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 DJI_0039_1_1_gsd.csv found, skipping grain sizing...
 20260430_MairD2026IG2_AR: DJI_0536_1_4.jpg (2/3)
 DJI_0536_1_4_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
+
 DJI_0536_1_4_gsd.csv found, skipping grain sizing...
 20260430_MairD2026IG2_AR: DSC_0577_1.jpg (3/3)
 DSC_0577_1_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
@@ -669,8 +672,8 @@ DSC_0577_1_gsd.csv found, skipping grain sizing...
 4_P1060348_3_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 4_P1060348_3_gsd.csv found, skipping grain sizing...
 
-
 ==================================================================================================================================
+
 20260430_MairD2026IG2_HP: CREF_2_T1.jpg (1/1)
 CREF_2_T1_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 CREF_2_T1_gsd.csv found, skipping grain sizing...
@@ -681,16 +684,18 @@ T1_Q2_0__2_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 T1_Q2_0__2_gsd.csv found, skipping grain sizing...
 
 ==================================================================================================================================
+
 20260430_MairD2026IG2_NB2: P5220768_2_cut.jpg (1/7)
 P5220768_2_cut_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 P5220768_2_cut_gsd.csv found, skipping grain sizing...
-
 20260430_MairD2026IG2_NB2: P5220899_1.jpg (2/7)
 P5220899_1_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 P5220899_1_gsd.csv found, skipping grain sizing...
+
 20260430_MairD2026IG2_NB2: P5240929_Crop_3.jpg (3/7)
 P5240929_Crop_3_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 P5240929_Crop_3_gsd.csv found, skipping grain sizing...
+
 20260430_MairD2026IG2_NB2: P5240982_1.jpg (4/7)
 P5240982_1_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 P5240982_1_gsd.csv found, skipping grain sizing...
@@ -700,7 +705,6 @@ P5251741_Crop2_gsd.csv found, skipping grain sizing...
 20260430_MairD2026IG2_NB2: P5252021_1.jpg (6/7)
 P5252021_1_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 P5252021_1_gsd.csv found, skipping grain sizing...
-
 20260430_MairD2026IG2_NB2: P5262238_1.jpg (7/7)
 P5262238_1_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 P5262238_1_gsd.csv found, skipping grain sizing...
@@ -714,9 +718,11 @@ Outcrop_KRS_22_47_18_40_IMG_6628_cropped_1_IG2_full_set_cp_SAM_gsd.csv found, sk
 Outcrop_KRS_22_47_18_40_IMG_6628_cropped_1_gsd.csv found, skipping grain sizing...
 
 ==================================================================================================================================
+
 20260430_MairD2026IG2_NZ2: Stream_sediment_HUR_22_1_20221209_092754_cropped_0_1.jpg (1/4)
 Stream_sediment_HUR_22_1_20221209_092754_cropped_0_1_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 Stream_sediment_HUR_22_1_20221209_092754_cropped_0_1_gsd.csv found, skipping grain sizing...
+
 20260430_MairD2026IG2_NZ2: Stream_sediment_HUR_22_1_20221209_092758_cropped_3__add1.jpg (2/4)
 Stream_sediment_HUR_22_1_20221209_092758_cropped_3__add1_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 Stream_sediment_HUR_22_1_20221209_092758_cropped_3__add1_gsd.csv found, skipping grain sizing...
@@ -726,7 +732,6 @@ Stream_sediment_HUR_22_1_20221209_092807_cropped_0_4_gsd.csv found, skipping gra
 20260430_MairD2026IG2_NZ2: Stream_sediment_KRS_21_48_4_P1030803_cropped__add1.jpg (4/4)
 Stream_sediment_KRS_21_48_4_P1030803_cropped__add1_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 Stream_sediment_KRS_21_48_4_P1030803_cropped__add1_gsd.csv found, skipping grain sizing...
-
 
 ==================================================================================================================================
 20260430_MairD2026IG2_PR: IMG_0167_0.jpg (1/2)
@@ -740,16 +745,17 @@ IMG_0239_0_gsd.csv found, skipping grain sizing...
 20260430_MairD2026IG2_S12: S1_a_DJI_0003_2_0.jpg (1/4)
 S1_a_DJI_0003_2_0_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 S1_a_DJI_0003_2_0_gsd.csv found, skipping grain sizing...
+
 20260430_MairD2026IG2_S12: S1_g_DJI_0171_2_0.jpg (2/4)
 S1_g_DJI_0171_2_0_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 S1_g_DJI_0171_2_0_gsd.csv found, skipping grain sizing...
+
 20260430_MairD2026IG2_S12: S1_g_DJI_0171_2_3.jpg (3/4)
 S1_g_DJI_0171_2_3_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 S1_g_DJI_0171_2_3_gsd.csv found, skipping grain sizing...
 20260430_MairD2026IG2_S12: S1_g_DJI_0208_2_6.jpg (4/4)
 S1_g_DJI_0208_2_6_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 S1_g_DJI_0208_2_6_gsd.csv found, skipping grain sizing...
-
 
 ==================================================================================================================================
 
@@ -885,7 +891,7 @@ D50 MAPE: 16.51%
 <Figure size 500x500 with 1 Axes>
 Ending Cell 16-----------------------------------------
 Executing Cell 17--------------------------------------
-Total time for prediction: 745.46 seconds
-Total time for full workflow: 758.49 seconds
+Total time for prediction: 731.35 seconds
+Total time for full workflow: 743.98 seconds
 
 Ending Cell 17-----------------------------------------

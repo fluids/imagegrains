@@ -20,7 +20,7 @@ Ending Cell 6------------------------------------------
 Executing Cell 7---------------------------------------
 Loading model from /qfs/people/chen200/Computation/Python/work/Mine/SFA/imagegrains/models/IG2_full_set_cp_SAM
 
-Loading model in 13.11 seconds
+Loading model in 2.40 seconds
 
 === Model Information ===
 Model ID: IG2_full_set_cp_SAM
@@ -38,21 +38,21 @@ Executing Cell 10--------------------------------------
 ==================================================================================================================================
 Processing folder: FH
 
-4_P1060348_3.jpg, 1/1, image read time 0.21 seconds, inference time 7.39 seconds....
-FH total image read time: 0.21 seconds, total predict time: 7.39 seconds
+4_P1060348_3.jpg, 1/1, image read time 0.00 seconds, inference time 0.52 seconds....
+FH total image read time: 0.00 seconds, total predict time: 0.52 seconds
 
 ==================================================================================================================================
 Processing folder: K1
 
-/tmp/ipykernel_1846/1224083610.py:120: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+/tmp/ipykernel_6767/1224083610.py:120: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
   sts_all = pd.concat([sts_all, sts_df], ignore_index=True)
 
-K1_C2_385.jpg, 1/2, image read time 0.01 seconds, inference time 1.76 seconds....
+K1_C2_385.jpg, 1/2, image read time 0.01 seconds, inference time 1.71 seconds....
 
-K1_C3_0449.jpg, 2/2, image read time 0.01 seconds, inference time 1.63 seconds....
-K1 total image read time: 0.02 seconds, total predict time: 3.39 seconds
+K1_C3_0449.jpg, 2/2, image read time 0.01 seconds, inference time 1.73 seconds....
+K1 total image read time: 0.02 seconds, total predict time: 3.44 seconds
 
-Total inference time for 2 folders: 11.17 seconds
+Total inference time for 2 folders: 4.03 seconds
 
 Ending Cell 10-----------------------------------------
 Executing Cell 11--------------------------------------
@@ -62,10 +62,10 @@ Executing Cell 12--------------------------------------
 FH: 4_P1060348_3.jpg (1/1)
 4_P1060348_3_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 
+
 ==================================================================================================================================
 K1: K1_C2_385.jpg (1/2)
 K1_C2_385_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
-
 K1: K1_C3_0449.jpg (2/2)
 K1_C3_0449_IG2_full_set_cp_SAM_gsd.csv found, skipping grain sizing...
 
@@ -75,7 +75,6 @@ Executing Cell 13--------------------------------------
 Ending Cell 13-----------------------------------------
 Executing Cell 14--------------------------------------
 FH: (1/2)
-
 /qfs/people/chen200/Computation/Python/work/Mine/SFA/imagegrains/demo_data/FH/segments_ig2/FH_summary_bootstrapping_ellipse.csv found, skipping...
 K1: (2/2)
 /qfs/people/chen200/Computation/Python/work/Mine/SFA/imagegrains/demo_data/K1/segments_ig2/K1_summary_bootstrapping_ellipse.csv found, skipping...
@@ -96,8 +95,8 @@ K1: (2/2)
 2  57.7    [50.8 66.4]   px  b-axis  bootstrapping             ellipse  
 Ending Cell 14-----------------------------------------
 Executing Cell 15--------------------------------------
-Total time for prediction: 11.17 seconds
-Total time for full workflow: 24.76 seconds
+Total time for prediction: 4.03 seconds
+Total time for full workflow: 6.94 seconds
 
 Ending Cell 15-----------------------------------------
 [IPKernelApp] ERROR | KeyboardInterrupt caught in kernel.
