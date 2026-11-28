@@ -6,6 +6,7 @@ tasknames=(
   "3a_ig_gsd_i9_nocut_filter" 
   "3b_ig_gsd_i9_nocut_filter_Run2"
   "3c_ig_gsd_i9_nocut_filter_Run3"
+  "4b_sam3_gsd_i9_nocut_filter"
 )
 
 echo "Working directory: $(pwd)"

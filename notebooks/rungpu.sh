@@ -8,6 +8,7 @@ tasknames=(
   "2c_ig_gsd_h100_nocut_filter_Run3"
   "2d_ig_gsd_h100_nocut_filter_singlediameter"
   "2e_ig_gsd_h100_cut_filter"
+  "4a_sam3_gsd_h100_nocut_filter"
 )
 
 echo "Working directory: $(pwd)"
